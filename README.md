@@ -1,19 +1,14 @@
-# Dune Atlas
+# Dune Atlas — Imperial Chronograph
+[**Launch the live archive**](https://lawsonmode.github.io/dune-atlas/)
 
-[**Open the live Dune Atlas**](https://lawsonmode.github.io/dune-atlas/)
-
-An unofficial interactive reference to the Dune novels and the separate cinematic continuity by Denis Villeneuve. Includes 23 novels, 10 story threads, 41 glossary terms, all three films, a dedicated Part Three chronology, and a novel-to-film continuity map. The spoiler control applies to the film event list and book comparison, as well as the existing novel views.
+An unofficial interactive reference to 23 Dune novels, 10 story threads, 41 glossary entries and Denis Villeneuve's separate cinematic trilogy. The holographic chronology runs horizontally: drag, swipe, scroll, use the arrow keys or scrub the navigator. Follow cyan branches below Dune and Dune Messiah into the film timeline. Part Three contains 11 selectable major scenes and a book-vs-film comparison. Spoilers and atmospheric motion can be toggled; preferences remain local.
 
 ## Run locally
+Open index.html. No build step, backend, external fonts, or dependencies are required. GitHub Pages deploys from main.
 
-Open \`index.html\` in a browser. All CSS, JavaScript, image assets, and data are included; no build step or server is required. GitHub Pages automatically deploys from the root of \`main\`.
+- index.html, style.css: responsive command deck
+- atlas.js: navigation, scene selection, timeline, filters, sand animation and spoiler control
+- data.js, threads.js, films.js: chronology, references and lore
+- arrakis.webp, eclipse.webp: original generated cinematic environment art
 
-## Files
-
-- \`index.html\`, \`style.css\`: the responsive archive layout
-- \`data.js\`, \`threads.js\`: original novel chronology, glossary, and story threads
-- \`films.js\`: film chronology, cross-continuity comparison, and source links
-- \`atlas.js\`: navigation, filtering, rendering, and spoiler controls
-- \`arrakis.webp\`: original generated desert illustration; no movie stills or film audio
-
-The GitHub site is a separate deployment from the original hosted Atlas. Fan reference only; no affiliation with Frank Herbert’s estate or the filmmakers.
+Fan reference only. No affiliation with the authors, filmmakers or studios; no film stills or music.
