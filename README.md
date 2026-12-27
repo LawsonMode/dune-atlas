@@ -12,3 +12,6 @@ Open index.html. No build step, backend, external fonts, or dependencies are req
 - arrakis.webp, eclipse.webp: original generated cinematic environment art
 
 Fan reference only. No affiliation with the authors, filmmakers or studios; no film stills or music.
+
+## Arrakis ecology exhibit
+[Illustrated spice cycle](https://lawsonmode.github.io/dune-atlas/ecology.html) — interactive cutaway, six selectable stages, playback, pause and source references. Original SVG schematic; not to scale.
